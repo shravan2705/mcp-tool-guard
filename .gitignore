@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+results/
+artifacts/
+*.jsonl.log
+audit.jsonl
+dist/
+build/
+*.egg-info/
+mcp-guard.lock.json
+build/
+*.egg-info/
