@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-tool-guard"
+description = "Scan, pin and guard MCP servers: stops poisoned tool descriptions, rug pulls, unapproved tools and leaked keys."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Shravan" }]
+keywords = ["mcp", "model-context-protocol", "ai-security", "tool-poisoning", "ai-agents", "prompt-injection"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Security"]
+dependencies = []
+dynamic = ["version"]
+
+[project.scripts]
+mcp-tool-guard = "mcp_tool_guard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/shravan2705/mcp-tool-guard"
+Issues = "https://github.com/shravan2705/mcp-tool-guard/issues"
+
+[tool.setuptools]
+packages = ["mcp_tool_guard"]
+
+[tool.setuptools.dynamic]
+version = { attr = "mcp_tool_guard.__version__" }
